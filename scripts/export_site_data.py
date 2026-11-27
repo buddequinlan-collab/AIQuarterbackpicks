@@ -55,7 +55,7 @@ def market_of(pick):
                        ("anytime", "Anytime TD/goal"), ("first td", "First scorer"),
                        ("rec yds", "Receiving yards"), ("receiving", "Receiving yards"),
                        ("receptions", "Receptions"), ("rush", "Rushing yards"),
-                       ("pass td", "Passing TDs"), ("pass yds", "Passing yards"),
+                       ("pass td", "Passing TDs"), ("pass yds", "Passing yards"), ("passing yds", "Passing yards"),
                        ("pts+reb", "Points + rebounds"), ("pts+ast", "Points + assists"),
                        ("rebounds", "Rebounds"), ("assists", "Assists"), ("threes", "Threes"),
                        ("points", "Points"), (" k", "Strikeouts"), ("hits", "Hits"),

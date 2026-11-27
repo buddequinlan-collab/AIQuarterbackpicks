@@ -1,6 +1,61 @@
 window.SITE_DATA = {
- "generated": "2026-11-10T00:57+00:00",
+ "generated": "2026-11-27T00:47+00:00",
  "slates": [
+  {
+   "id": "tnf_kc_buf_2026-11-26",
+   "sport": "NFL",
+   "date": "2026-11-26",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "KC @ BUF",
+     "pick": "Patrick Mahomes (KC) Over 228.5 passing yds",
+     "odds": "-113",
+     "model_pct": 66.9,
+     "book_pct": 50.0,
+     "edge": 16.9,
+     "why": "Model 276.6, blended mean 252.6; 324 yds last week, Walker out tilts KC to the air, and Buffalo is without top CB Benford.",
+     "time": "Thu 8:20p ET",
+     "market": "Passing yards",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "KC @ BUF",
+     "market": "Anytime TD/goal",
+     "time": "Thu 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "KC @ BUF",
+     "market": "Rushing yards",
+     "time": "Thu 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "KC @ BUF",
+     "market": "Receiving yards",
+     "time": "Thu 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "KC @ BUF",
+     "market": "Spread",
+     "time": "Thu 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "KC @ BUF",
+     "market": "Same-game parlay",
+     "time": "Thu 8:20p ET"
+    }
+   ]
+  },
   {
    "id": "mnf_buf_min_2026-11-09",
    "sport": "NFL",
@@ -51,7 +106,7 @@ window.SITE_DATA = {
      "locked": true,
      "tier": "lean",
      "game": "BUF @ MIN",
-     "market": "Total",
+     "market": "Passing yards",
      "time": "Mon 8:15p ET"
     },
     {
@@ -216,7 +271,7 @@ window.SITE_DATA = {
      "locked": true,
      "tier": "lean",
      "game": "CHI @ SEA",
-     "market": "Total",
+     "market": "Passing yards",
      "time": "Mon 8:15p ET"
     },
     {
@@ -285,7 +340,7 @@ window.SITE_DATA = {
      "locked": true,
      "tier": "lean",
      "game": "NE @ MIA",
-     "market": "Total",
+     "market": "Passing yards",
      "time": "Sun 4:25p ET"
     },
     {
@@ -301,75 +356,6 @@ window.SITE_DATA = {
      "game": "KC @ DEN",
      "market": "Moneyline",
      "time": "Sun 4:25p ET"
-    }
-   ]
-  },
-  {
-   "id": "cfb_slate_2026-10-31",
-   "sport": "College Football",
-   "date": "2026-10-31",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "Mississippi State @ Texas",
-     "pick": "Mississippi State +20.5",
-     "odds": "-114",
-     "model_pct": 56.3,
-     "book_pct": 50.9,
-     "edge": 5.4,
-     "why": "Projected Texas 35, Mississippi State 16. Model has Texas by 18, under the 20.5.",
-     "time": "7:30p",
-     "market": "Spread",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "App State @ Georgia Southern",
-     "market": "Spread",
-     "time": "6:30p"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Missouri @ Arkansas",
-     "market": "Spread",
-     "time": "7:45p"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Army @ Memphis",
-     "market": "Spread",
-     "time": "8:00p"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Northern Illinois @ UNLV",
-     "market": "Spread",
-     "time": "10:30p"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Washington State @ San Diego State",
-     "market": "Total",
-     "time": "7:00p"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Missouri @ Arkansas",
-     "market": "Moneyline",
-     "time": "7:45p"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Texas State @ Boise State",
-     "market": "Moneyline",
-     "time": "10:00p"
     }
    ]
   }

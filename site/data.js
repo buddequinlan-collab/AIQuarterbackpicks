@@ -1,6 +1,178 @@
 window.SITE_DATA = {
- "generated": "2026-11-27T00:47+00:00",
+ "generated": "2026-11-30T23:11+00:00",
  "slates": [
+  {
+   "id": "mnf_car_tb_2026-11-30",
+   "sport": "NFL",
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "CAR @ TB",
+     "pick": "TD: Chuba Hubbard (CAR) anytime",
+     "odds": "+100",
+     "model_pct": 55.3,
+     "book_pct": 44.5,
+     "edge": 10.8,
+     "why": "0.81 expected TDs on ~18 carries; 27 carries and 2 TDs last week with Brooks still on IR.",
+     "time": "Mon 8:15p ET",
+     "market": "Anytime TD/goal",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CAR @ TB",
+     "market": "Passing yards",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CAR @ TB",
+     "market": "Receiving yards",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CAR @ TB",
+     "market": "Passing yards",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ TB",
+     "market": "Receptions",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ TB",
+     "market": "Rushing yards",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ TB",
+     "market": "Total",
+     "time": "Mon 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "CAR @ TB",
+     "market": "Same-game parlay",
+     "time": "Mon 8:15p ET"
+    }
+   ]
+  },
+  {
+   "id": "nba_slate_2026-11-30",
+   "sport": "NBA",
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "Spurs @ Bucks",
+     "pick": "De'Aaron Fox points over 16.5",
+     "odds": "-113",
+     "model_pct": 60.6,
+     "book_pct": 53.1,
+     "edge": 7.5,
+     "why": "Wembanyama and Harper both out for San Antonio, so the scoring load shifts to the guards; model 60.6%. Holds at FanDuel minutes and with slate bias removed.",
+     "time": "8:00p ET",
+     "market": "Points",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Spurs @ Bucks",
+     "market": "Points + rebounds",
+     "time": "8:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Celtics @ Mavericks",
+     "market": "Points + rebounds",
+     "time": "8:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "Spurs @ Bucks",
+     "market": "Same-game parlay",
+     "time": "8:00p ET"
+    }
+   ]
+  },
+  {
+   "id": "nhl_slate_2026-11-30",
+   "sport": "NHL",
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "CAR @ NYR",
+     "pick": "Joonas Korpisalo saves over 27.5",
+     "odds": "-102",
+     "model_pct": 62.9,
+     "book_pct": 50.5,
+     "edge": 12.4,
+     "why": "Carolina leads this slate in shots (33.5 a game); model 29.7 saves. Prop voids if Korpisalo does not start.",
+     "time": "7:00p ET",
+     "market": "Saves",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CBJ @ PIT",
+     "market": "Saves",
+     "time": "7:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CAR @ NYR",
+     "market": "Shots on goal",
+     "time": "7:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CHI @ WPG",
+     "market": "Saves",
+     "time": "7:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "PHI @ TOR",
+     "market": "Shots on goal",
+     "time": "7:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "PHI @ TOR",
+     "market": "Points",
+     "time": "7:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "CAR @ NYR",
+     "market": "Same-game parlay",
+     "time": "7:00p ET"
+    }
+   ]
+  },
   {
    "id": "tnf_kc_buf_2026-11-26",
    "sport": "NFL",
@@ -176,185 +348,6 @@ window.SITE_DATA = {
      "tier": "sgp",
      "game": "GB @ NE",
      "market": "Same-game parlay",
-     "time": "Sun 4:25p ET"
-    }
-   ]
-  },
-  {
-   "id": "nba_slate_2026-11-04",
-   "sport": "NBA",
-   "date": "2026-11-04",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "Heat @ Clippers",
-     "pick": "Max Strus pts+reb over 14.5",
-     "odds": "-102",
-     "model_pct": 58.2,
-     "book_pct": 50.5,
-     "edge": 7.7,
-     "why": "Ingram, Beal and J. Miller out; model 11.4 pts + 5.4 reb in 23 min. Holds at FanDuel minutes. Small sample (13 games since 2025-26).",
-     "time": "10:30p ET",
-     "market": "Points + rebounds",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Mavericks @ Spurs",
-     "market": "Threes",
-     "time": "9:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Heat @ Clippers",
-     "market": "Rebounds",
-     "time": "10:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Lakers @ Kings",
-     "market": "Rebounds",
-     "time": "10:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "Heat @ Clippers",
-     "market": "Same-game parlay",
-     "time": "10:30p ET"
-    }
-   ]
-  },
-  {
-   "id": "mnf_chi_sea_2026-11-02",
-   "sport": "NFL",
-   "date": "2026-11-02",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "CHI @ SEA",
-     "pick": "Jaxon Smith-Njigba (SEA) Over 99.5 receiving yds",
-     "odds": "-113",
-     "model_pct": 68.8,
-     "book_pct": 50.0,
-     "edge": 18.8,
-     "why": "Averaging 124 yds on 11 targets a game; Shaheed inactive adds ~6% target share. Blended 112. Holds with slate bias removed (+15.8).",
-     "time": "Mon 8:15p ET",
-     "market": "Receiving yards",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CHI @ SEA",
-     "market": "Receptions",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CHI @ SEA",
-     "market": "Anytime TD/goal",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CHI @ SEA",
-     "market": "Receiving yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CHI @ SEA",
-     "market": "Passing yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CHI @ SEA",
-     "market": "Total",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "CHI @ SEA",
-     "market": "Same-game parlay",
-     "time": "Mon 8:15p ET"
-    }
-   ]
-  },
-  {
-   "id": "nfl_late_2026-11-01",
-   "sport": "NFL",
-   "date": "2026-11-01",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "KC @ DEN",
-     "pick": "Kenneth Walker III (KC) Over 85.5 rushing yds",
-     "odds": "-113",
-     "model_pct": 69.8,
-     "book_pct": 50.0,
-     "edge": 19.8,
-     "why": "Averaging 117 rush yds on ~20 carries a game; model 111, blended 98.5. Holds with slate bias removed (+17.9).",
-     "time": "Sun 4:25p ET",
-     "market": "Rushing yards",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "KC @ DEN",
-     "market": "Anytime TD/goal",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "KC @ DEN",
-     "market": "Receiving yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "NE @ MIA",
-     "market": "Rushing yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "NE @ MIA",
-     "market": "Rushing yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "NE @ MIA",
-     "market": "Passing yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "NE @ MIA",
-     "market": "Rushing yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "KC @ DEN",
-     "market": "Moneyline",
      "time": "Sun 4:25p ET"
     }
    ]

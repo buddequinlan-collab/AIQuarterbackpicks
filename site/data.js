@@ -1,6 +1,68 @@
 window.SITE_DATA = {
- "generated": "2026-12-01T03:10+00:00",
+ "generated": "2026-12-01T17:14+00:00",
  "slates": [
+  {
+   "id": "nba_slate_2026-12-01",
+   "sport": "NBA",
+   "date": "2026-12-01",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "Grizzlies @ 76ers",
+     "pick": "Joel Embiid rebounds over 8.5",
+     "odds": "-114",
+     "model_pct": 60.6,
+     "book_pct": 53.3,
+     "edge": 7.3,
+     "why": "Memphis is without Edey, Grant and Boozer, and Philly is without Brown and Wade, so the glass is open; Embiid is 9.1 reb a game this season and the model has 10.3. Holds at FanDuel minutes and with slate bias removed.",
+     "time": "7:00p ET",
+     "market": "Rebounds",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Timberwolves @ Trail Blazers",
+     "market": "Points + rebounds",
+     "time": "11:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Raptors @ Rockets",
+     "market": "Rebounds",
+     "time": "8:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Grizzlies @ 76ers",
+     "market": "Rebounds",
+     "time": "7:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Grizzlies @ 76ers",
+     "market": "Rebounds",
+     "time": "7:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Grizzlies @ 76ers",
+     "market": "Rebounds",
+     "time": "7:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "Grizzlies @ 76ers",
+     "market": "Same-game parlay",
+     "time": "7:00p ET"
+    }
+   ]
+  },
   {
    "id": "mnf_car_tb_2026-11-30",
    "sport": "NFL",
@@ -273,68 +335,6 @@ window.SITE_DATA = {
      "game": "KC @ BUF",
      "market": "Same-game parlay",
      "time": "Thu 8:20p ET"
-    }
-   ]
-  },
-  {
-   "id": "mnf_buf_min_2026-11-09",
-   "sport": "NFL",
-   "date": "2026-11-09",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "BUF @ MIN",
-     "pick": "Justin Jefferson (MIN) Under 6.5 receptions",
-     "odds": "-122",
-     "model_pct": 67.8,
-     "book_pct": 51.4,
-     "edge": 16.4,
-     "why": "Blended mean 5.7 catches even after adding Jennings' targets; holds with slate bias removed (+16.7).",
-     "time": "Mon 8:15p ET",
-     "market": "Receptions",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "BUF @ MIN",
-     "market": "Anytime TD/goal",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "BUF @ MIN",
-     "market": "Spread",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "BUF @ MIN",
-     "market": "Receiving yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "BUF @ MIN",
-     "market": "Receiving yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "BUF @ MIN",
-     "market": "Passing yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "BUF @ MIN",
-     "market": "Same-game parlay",
-     "time": "Mon 8:15p ET"
     }
    ]
   }

@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-11-30T23:11+00:00",
+ "generated": "2026-12-01T03:10+00:00",
  "slates": [
   {
    "id": "mnf_car_tb_2026-11-30",
@@ -67,6 +67,54 @@ window.SITE_DATA = {
      "game": "CAR @ TB",
      "market": "Same-game parlay",
      "time": "Mon 8:15p ET"
+    }
+   ]
+  },
+  {
+   "id": "nba_nop_sac_2026-11-30",
+   "sport": "NBA",
+   "date": "2026-11-30",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "Pelicans @ Kings",
+     "pick": "Keegan Murray rebounds over 4.5",
+     "odds": "-120",
+     "model_pct": 62.2,
+     "book_pct": 54.5,
+     "edge": 7.7,
+     "why": "Model 6.2 rebounds; Kings without LaVine and Raynaud. Holds at FanDuel minutes and with slate bias removed.",
+     "time": "10:00p ET",
+     "market": "Rebounds",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Pelicans @ Kings",
+     "market": "Points + rebounds",
+     "time": "10:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Pelicans @ Kings",
+     "market": "Rebounds",
+     "time": "10:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Pelicans @ Kings",
+     "market": "Points + rebounds",
+     "time": "10:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "Pelicans @ Kings",
+     "market": "Same-game parlay",
+     "time": "10:00p ET"
     }
    ]
   },
@@ -287,68 +335,6 @@ window.SITE_DATA = {
      "game": "BUF @ MIN",
      "market": "Same-game parlay",
      "time": "Mon 8:15p ET"
-    }
-   ]
-  },
-  {
-   "id": "nfl_gb_ne_2026-11-08",
-   "sport": "NFL",
-   "date": "2026-11-08",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "GB @ NE",
-     "pick": "Josh Jacobs (GB) Over 3.5 receptions",
-     "odds": "-102",
-     "model_pct": 56.3,
-     "book_pct": 47.2,
-     "edge": 9.1,
-     "why": "5.5 catches on 6.5 targets a game since returning in Week 7; MarShawn Lloyd inactive. Holds with slate bias removed (+11.4).",
-     "time": "Sun 4:25p ET",
-     "market": "Receptions",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "GB @ NE",
-     "market": "Receiving yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "GB @ NE",
-     "market": "Anytime TD/goal",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "GB @ NE",
-     "market": "Rushing yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "GB @ NE",
-     "market": "Receiving yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "GB @ NE",
-     "market": "Spread",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "GB @ NE",
-     "market": "Same-game parlay",
-     "time": "Sun 4:25p ET"
     }
    ]
   }

@@ -1,6 +1,54 @@
 window.SITE_DATA = {
- "generated": "2026-12-01T17:14+00:00",
+ "generated": "2026-12-02T02:27+00:00",
  "slates": [
+  {
+   "id": "nba_late_2026-12-01",
+   "sport": "NBA",
+   "date": "2026-12-01",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "Timberwolves @ Trail Blazers",
+     "pick": "Jaden McDaniels assists over 3.5",
+     "odds": "+132",
+     "model_pct": 47.2,
+     "book_pct": 43.1,
+     "edge": 4.1,
+     "why": "Plus money with Ball and Edwards out; 3.6 ast a game this season in 34 min. Holds both checks.",
+     "time": "11:00p ET",
+     "market": "Assists",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "Timberwolves @ Trail Blazers",
+     "market": "Rebounds + assists",
+     "time": "11:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Jazz @ Warriors",
+     "market": "Assists",
+     "time": "10:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "Jazz @ Warriors",
+     "market": "Rebounds",
+     "time": "10:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "Timberwolves @ Trail Blazers",
+     "market": "Same-game parlay",
+     "time": "11:00p ET"
+    }
+   ]
+  },
   {
    "id": "nba_slate_2026-12-01",
    "sport": "NBA",
@@ -18,13 +66,6 @@ window.SITE_DATA = {
      "time": "7:00p ET",
      "market": "Rebounds",
      "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Timberwolves @ Trail Blazers",
-     "market": "Points + rebounds",
-     "time": "11:00p ET"
     },
     {
      "locked": true,
@@ -280,61 +321,6 @@ window.SITE_DATA = {
      "game": "CAR @ NYR",
      "market": "Same-game parlay",
      "time": "7:00p ET"
-    }
-   ]
-  },
-  {
-   "id": "tnf_kc_buf_2026-11-26",
-   "sport": "NFL",
-   "date": "2026-11-26",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "KC @ BUF",
-     "pick": "Patrick Mahomes (KC) Over 228.5 passing yds",
-     "odds": "-113",
-     "model_pct": 66.9,
-     "book_pct": 50.0,
-     "edge": 16.9,
-     "why": "Model 276.6, blended mean 252.6; 324 yds last week, Walker out tilts KC to the air, and Buffalo is without top CB Benford.",
-     "time": "Thu 8:20p ET",
-     "market": "Passing yards",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "KC @ BUF",
-     "market": "Anytime TD/goal",
-     "time": "Thu 8:20p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "KC @ BUF",
-     "market": "Rushing yards",
-     "time": "Thu 8:20p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "KC @ BUF",
-     "market": "Receiving yards",
-     "time": "Thu 8:20p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "KC @ BUF",
-     "market": "Spread",
-     "time": "Thu 8:20p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "KC @ BUF",
-     "market": "Same-game parlay",
-     "time": "Thu 8:20p ET"
     }
    ]
   }

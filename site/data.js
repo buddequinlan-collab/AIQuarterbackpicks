@@ -1,8 +1,8 @@
 window.SITE_DATA = {
- "generated": "2026-12-06T18:03+00:00",
+ "generated": "2026-12-06T19:53+00:00",
  "slates": [
   {
-   "id": "nfl_slate_2026-12-06",
+   "id": "nfl_late_2026-12-06",
    "sport": "NFL",
    "date": "2026-12-06",
    "picks": [
@@ -14,7 +14,7 @@ window.SITE_DATA = {
      "model_pct": 70.8,
      "book_pct": 47.2,
      "edge": 23.6,
-     "why": "Model 7.6 catches on ~12 targets with Goedert out; blended 6.5. Questionable (glute/elbow) but expected to play: check inactives at 2:35p CT.",
+     "why": "Confirmed active; Goedert inactive. Model 7.6 catches on ~12 targets, blended 6.5.",
      "time": "Sun 4:05p ET",
      "market": "Receptions",
      "locked": false
@@ -22,9 +22,16 @@ window.SITE_DATA = {
     {
      "locked": true,
      "tier": "pick",
-     "game": "SF @ NYG",
+     "game": "CAR @ MIN",
+     "market": "Passing yards",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "BUF @ NE",
      "market": "Receiving yards",
-     "time": "Sun 1:00p ET"
+     "time": "Sun 4:25p ET"
     },
     {
      "locked": true,
@@ -32,6 +39,82 @@ window.SITE_DATA = {
      "game": "BUF @ NE",
      "market": "Rushing yards",
      "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "PHI @ ARI",
+     "market": "Receiving yards",
+     "time": "Sun 4:05p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "MIA @ DEN",
+     "market": "Receiving yards",
+     "time": "Sun 4:05p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ MIN",
+     "market": "Receiving yards",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ MIN",
+     "market": "Anytime TD/goal",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "MIA @ DEN",
+     "market": "Spread",
+     "time": "Sun 4:05p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Total",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "BUF @ NE",
+     "market": "Spread",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "CAR @ MIN",
+     "market": "Same-game parlay",
+     "time": "Sun 4:25p ET"
+    }
+   ]
+  },
+  {
+   "id": "nfl_slate_2026-12-06",
+   "sport": "NFL",
+   "date": "2026-12-06",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "SF @ NYG",
+     "pick": "Malik Nabers (NYG) Over 58.5 receiving yds",
+     "odds": "-113",
+     "model_pct": 65.5,
+     "book_pct": 50.0,
+     "edge": 15.5,
+     "why": "Model 78.5, blended mean 68.5. Giants trail by 6 in the projection with Skattebo out, so the volume tilts to the pass game and Nabers.",
+     "time": "Sun 1:00p ET",
+     "market": "Receiving yards",
+     "locked": false
     },
     {
      "locked": true,
@@ -57,27 +140,6 @@ window.SITE_DATA = {
     {
      "locked": true,
      "tier": "lean",
-     "game": "MIA @ DEN",
-     "market": "Receiving yards",
-     "time": "Sun 4:05p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "BUF @ NE",
-     "market": "Receiving yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CAR @ MIN",
-     "market": "Receiving yards",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
      "game": "JAX @ CHI",
      "market": "Rushing yards",
      "time": "Sun 1:00p ET"
@@ -92,30 +154,9 @@ window.SITE_DATA = {
     {
      "locked": true,
      "tier": "lean",
-     "game": "CAR @ MIN",
-     "market": "Anytime TD/goal",
-     "time": "Sun 4:25p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
      "game": "WSH @ TEN",
      "market": "Receiving yards",
      "time": "Sun 1:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "MIA @ DEN",
-     "market": "Spread",
-     "time": "Sun 4:05p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "HOU @ PIT",
-     "market": "Total",
-     "time": "Sun 8:20p ET"
     },
     {
      "locked": true,
@@ -350,47 +391,6 @@ window.SITE_DATA = {
      "game": "Pelicans @ Kings",
      "market": "Same-game parlay",
      "time": "10:00p ET"
-    }
-   ]
-  },
-  {
-   "id": "nba_slate_2026-11-30",
-   "sport": "NBA",
-   "date": "2026-11-30",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "Spurs @ Bucks",
-     "pick": "De'Aaron Fox points over 16.5",
-     "odds": "-113",
-     "model_pct": 60.6,
-     "book_pct": 53.1,
-     "edge": 7.5,
-     "why": "Wembanyama and Harper both out for San Antonio, so the scoring load shifts to the guards; model 60.6%. Holds at FanDuel minutes and with slate bias removed.",
-     "time": "8:00p ET",
-     "market": "Points",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Spurs @ Bucks",
-     "market": "Points + rebounds",
-     "time": "8:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Celtics @ Mavericks",
-     "market": "Points + rebounds",
-     "time": "8:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "Spurs @ Bucks",
-     "market": "Same-game parlay",
-     "time": "8:00p ET"
     }
    ]
   }

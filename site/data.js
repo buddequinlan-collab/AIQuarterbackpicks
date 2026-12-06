@@ -1,5 +1,5 @@
 window.SITE_DATA = {
- "generated": "2026-12-06T19:53+00:00",
+ "generated": "2026-12-06T23:34+00:00",
  "slates": [
   {
    "id": "nfl_late_2026-12-06",
@@ -74,13 +74,6 @@ window.SITE_DATA = {
      "game": "MIA @ DEN",
      "market": "Spread",
      "time": "Sun 4:05p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "HOU @ PIT",
-     "market": "Total",
-     "time": "Sun 8:20p ET"
     },
     {
      "locked": true,
@@ -171,6 +164,68 @@ window.SITE_DATA = {
      "game": "LAC @ TB",
      "market": "Same-game parlay",
      "time": "Sun 1:00p ET"
+    }
+   ]
+  },
+  {
+   "id": "snf_hou_pit_2026-12-06",
+   "sport": "NFL",
+   "date": "2026-12-06",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "HOU @ PIT",
+     "pick": "C.J. Stroud (HOU) Over 215.5 passing yds",
+     "odds": "-113",
+     "model_pct": 66.9,
+     "book_pct": 50.0,
+     "edge": 16.9,
+     "why": "Model 264, blended mean 240. Over 215 in 2 of his last 4 (384, 346), and PIT's secondary is missing Elliott (IR) and Echols (out).",
+     "time": "Sun 8:20p ET",
+     "market": "Passing yards",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "HOU @ PIT",
+     "market": "Total",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Passing yards",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Total",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Receiving yards",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Receiving yards",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "HOU @ PIT",
+     "market": "Same-game parlay",
+     "time": "Sun 8:20p ET"
     }
    ]
   },
@@ -343,54 +398,6 @@ window.SITE_DATA = {
      "game": "CAR @ TB",
      "market": "Same-game parlay",
      "time": "Mon 8:15p ET"
-    }
-   ]
-  },
-  {
-   "id": "nba_nop_sac_2026-11-30",
-   "sport": "NBA",
-   "date": "2026-11-30",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "Pelicans @ Kings",
-     "pick": "Keegan Murray rebounds over 4.5",
-     "odds": "-120",
-     "model_pct": 62.2,
-     "book_pct": 54.5,
-     "edge": 7.7,
-     "why": "Model 6.2 rebounds; Kings without LaVine and Raynaud. Holds at FanDuel minutes and with slate bias removed.",
-     "time": "10:00p ET",
-     "market": "Rebounds",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Pelicans @ Kings",
-     "market": "Points + rebounds",
-     "time": "10:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Pelicans @ Kings",
-     "market": "Rebounds",
-     "time": "10:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Pelicans @ Kings",
-     "market": "Points + rebounds",
-     "time": "10:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "Pelicans @ Kings",
-     "market": "Same-game parlay",
-     "time": "10:00p ET"
     }
    ]
   }

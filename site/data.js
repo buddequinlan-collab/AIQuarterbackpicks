@@ -1,6 +1,138 @@
 window.SITE_DATA = {
- "generated": "2026-12-02T02:27+00:00",
+ "generated": "2026-12-06T18:03+00:00",
  "slates": [
+  {
+   "id": "nfl_slate_2026-12-06",
+   "sport": "NFL",
+   "date": "2026-12-06",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "PHI @ ARI",
+     "pick": "DeVonta Smith (PHI) Over 5.5 receptions",
+     "odds": "-102",
+     "model_pct": 70.8,
+     "book_pct": 47.2,
+     "edge": 23.6,
+     "why": "Model 7.6 catches on ~12 targets with Goedert out; blended 6.5. Questionable (glute/elbow) but expected to play: check inactives at 2:35p CT.",
+     "time": "Sun 4:05p ET",
+     "market": "Receptions",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "SF @ NYG",
+     "market": "Receiving yards",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "BUF @ NE",
+     "market": "Rushing yards",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "SF @ NYG",
+     "market": "Anytime TD/goal",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "LAC @ TB",
+     "market": "Rushing yards",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "WSH @ TEN",
+     "market": "Receiving yards",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "MIA @ DEN",
+     "market": "Receiving yards",
+     "time": "Sun 4:05p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "BUF @ NE",
+     "market": "Receiving yards",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ MIN",
+     "market": "Receiving yards",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "JAX @ CHI",
+     "market": "Rushing yards",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "DET @ ATL",
+     "market": "Receptions",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CAR @ MIN",
+     "market": "Anytime TD/goal",
+     "time": "Sun 4:25p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "WSH @ TEN",
+     "market": "Receiving yards",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "MIA @ DEN",
+     "market": "Spread",
+     "time": "Sun 4:05p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "HOU @ PIT",
+     "market": "Total",
+     "time": "Sun 8:20p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "GB @ NO",
+     "market": "Spread",
+     "time": "Sun 1:00p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "LAC @ TB",
+     "market": "Same-game parlay",
+     "time": "Sun 1:00p ET"
+    }
+   ]
+  },
   {
    "id": "nba_late_2026-12-01",
    "sport": "NBA",
@@ -259,68 +391,6 @@ window.SITE_DATA = {
      "game": "Spurs @ Bucks",
      "market": "Same-game parlay",
      "time": "8:00p ET"
-    }
-   ]
-  },
-  {
-   "id": "nhl_slate_2026-11-30",
-   "sport": "NHL",
-   "date": "2026-11-30",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "CAR @ NYR",
-     "pick": "Joonas Korpisalo saves over 27.5",
-     "odds": "-102",
-     "model_pct": 62.9,
-     "book_pct": 50.5,
-     "edge": 12.4,
-     "why": "Carolina leads this slate in shots (33.5 a game); model 29.7 saves. Prop voids if Korpisalo does not start.",
-     "time": "7:00p ET",
-     "market": "Saves",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CBJ @ PIT",
-     "market": "Saves",
-     "time": "7:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CAR @ NYR",
-     "market": "Shots on goal",
-     "time": "7:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CHI @ WPG",
-     "market": "Saves",
-     "time": "7:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "PHI @ TOR",
-     "market": "Shots on goal",
-     "time": "7:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "PHI @ TOR",
-     "market": "Points",
-     "time": "7:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "CAR @ NYR",
-     "market": "Same-game parlay",
-     "time": "7:00p ET"
     }
    ]
   }

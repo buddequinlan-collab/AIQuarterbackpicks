@@ -1,6 +1,82 @@
 window.SITE_DATA = {
- "generated": "2026-12-06T23:34+00:00",
+ "generated": "2026-12-18T01:15+00:00",
  "slates": [
+  {
+   "id": "tnf_sf_lac_2026-12-17",
+   "sport": "NFL",
+   "date": "2026-12-17",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "SF @ LAC",
+     "pick": "George Kittle (SF) Under 55.5 receiving yds",
+     "odds": "-113",
+     "model_pct": 64.7,
+     "book_pct": 50.0,
+     "edge": 14.7,
+     "why": "Model 37, blended mean 46. Only 3-5 targets in 3 of his last 4 games since Mike Evans returned.",
+     "time": "Thu 8:15p ET",
+     "market": "Receiving yards",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "SF @ LAC",
+     "market": "Receptions",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "SF @ LAC",
+     "market": "Receiving yards",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "SF @ LAC",
+     "market": "Passing yards",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "SF @ LAC",
+     "market": "Receptions",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "SF @ LAC",
+     "market": "Anytime TD/goal",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "SF @ LAC",
+     "market": "Rushing yards",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "SF @ LAC",
+     "market": "Moneyline",
+     "time": "Thu 8:15p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "SF @ LAC",
+     "market": "Same-game parlay",
+     "time": "Thu 8:15p ET"
+    }
+   ]
+  },
   {
    "id": "nfl_late_2026-12-06",
    "sport": "NFL",
@@ -329,75 +405,6 @@ window.SITE_DATA = {
      "game": "Grizzlies @ 76ers",
      "market": "Same-game parlay",
      "time": "7:00p ET"
-    }
-   ]
-  },
-  {
-   "id": "mnf_car_tb_2026-11-30",
-   "sport": "NFL",
-   "date": "2026-11-30",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "CAR @ TB",
-     "pick": "TD: Chuba Hubbard (CAR) anytime",
-     "odds": "+100",
-     "model_pct": 55.3,
-     "book_pct": 44.5,
-     "edge": 10.8,
-     "why": "0.81 expected TDs on ~18 carries; 27 carries and 2 TDs last week with Brooks still on IR.",
-     "time": "Mon 8:15p ET",
-     "market": "Anytime TD/goal",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CAR @ TB",
-     "market": "Passing yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CAR @ TB",
-     "market": "Receiving yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "CAR @ TB",
-     "market": "Passing yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CAR @ TB",
-     "market": "Receptions",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CAR @ TB",
-     "market": "Rushing yards",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "CAR @ TB",
-     "market": "Total",
-     "time": "Mon 8:15p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "CAR @ TB",
-     "market": "Same-game parlay",
-     "time": "Mon 8:15p ET"
     }
    ]
   }

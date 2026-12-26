@@ -1,6 +1,89 @@
 window.SITE_DATA = {
- "generated": "2026-12-18T01:15+00:00",
+ "generated": "2026-12-26T20:45+00:00",
  "slates": [
+  {
+   "id": "nfl_cin_ind_2026-12-26",
+   "sport": "NFL",
+   "date": "2026-12-26",
+   "picks": [
+    {
+     "tier": "pick",
+     "game": "CIN @ IND",
+     "pick": "Joe Burrow (CIN) Under 294.5 passing yds",
+     "odds": "-113",
+     "model_pct": 65.7,
+     "book_pct": 50.0,
+     "edge": 15.7,
+     "why": "Model 250, blended mean 272. 141, 306, 217, 257 his last four; a 9.5-point favorite can lean on Perine late.",
+     "time": "Sat 4:30p ET",
+     "market": "Passing yards",
+     "locked": false
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CIN @ IND",
+     "market": "Receptions",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CIN @ IND",
+     "market": "Receiving yards",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "pick",
+     "game": "CIN @ IND",
+     "market": "Total",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CIN @ IND",
+     "market": "Passing yards",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CIN @ IND",
+     "market": "Anytime TD/goal",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CIN @ IND",
+     "market": "Spread",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CIN @ IND",
+     "market": "Rushing yards",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "lean",
+     "game": "CIN @ IND",
+     "market": "Total",
+     "time": "Sat 4:30p ET"
+    },
+    {
+     "locked": true,
+     "tier": "sgp",
+     "game": "CIN @ IND",
+     "market": "Passing yards",
+     "time": "Sat 4:30p ET"
+    }
+   ]
+  },
   {
    "id": "tnf_sf_lac_2026-12-17",
    "sport": "NFL",
@@ -350,61 +433,6 @@ window.SITE_DATA = {
      "game": "Timberwolves @ Trail Blazers",
      "market": "Same-game parlay",
      "time": "11:00p ET"
-    }
-   ]
-  },
-  {
-   "id": "nba_slate_2026-12-01",
-   "sport": "NBA",
-   "date": "2026-12-01",
-   "picks": [
-    {
-     "tier": "pick",
-     "game": "Grizzlies @ 76ers",
-     "pick": "Joel Embiid rebounds over 8.5",
-     "odds": "-114",
-     "model_pct": 60.6,
-     "book_pct": 53.3,
-     "edge": 7.3,
-     "why": "Memphis is without Edey, Grant and Boozer, and Philly is without Brown and Wade, so the glass is open; Embiid is 9.1 reb a game this season and the model has 10.3. Holds at FanDuel minutes and with slate bias removed.",
-     "time": "7:00p ET",
-     "market": "Rebounds",
-     "locked": false
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Raptors @ Rockets",
-     "market": "Rebounds",
-     "time": "8:30p ET"
-    },
-    {
-     "locked": true,
-     "tier": "pick",
-     "game": "Grizzlies @ 76ers",
-     "market": "Rebounds",
-     "time": "7:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Grizzlies @ 76ers",
-     "market": "Rebounds",
-     "time": "7:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "lean",
-     "game": "Grizzlies @ 76ers",
-     "market": "Rebounds",
-     "time": "7:00p ET"
-    },
-    {
-     "locked": true,
-     "tier": "sgp",
-     "game": "Grizzlies @ 76ers",
-     "market": "Same-game parlay",
-     "time": "7:00p ET"
     }
    ]
   }
